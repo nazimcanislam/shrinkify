@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **📦 Bu depo arşivlenmiştir ve yerini [ByteDiet](https://github.com/nazimcanislam/byte-diet) projesine bırakmıştır.**
+>
+> Shrinkify artık geliştirilmemektedir. Aynı fikir **Tauri v2 + Rust + FFmpeg + ImageMagick** ile sıfırdan **ByteDiet** adıyla yeniden yazılmıştır — BPP/piksel yoğunluğu denetimi, GPU donanım hızlandırma ve sıkı EXIF, zaman damgası, çözünürlük ve boyut güvenlik kilitleriyle.
+>
+> 👉 **Tanıtım Sayfası & İndirme:** https://nazimcanislam.github.io/byte-diet/  
+> 👉 **GitHub Deposu:** https://github.com/nazimcanislam/byte-diet
+
 <div align="center">
   <img src="assets/icon.png" width="96" alt="Shrinkify ikonu" />
   <h1>Shrinkify</h1>

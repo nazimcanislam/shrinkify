@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **📦 This repository is archived and superseded by [ByteDiet](https://github.com/nazimcanislam/byte-diet).**
+>
+> Shrinkify is no longer maintained. The idea has been rebuilt from scratch in **Tauri v2 + Rust + FFmpeg + ImageMagick** as **ByteDiet** — featuring BPP/pixel-density auditing, GPU hardware acceleration, and strict EXIF, timestamp, resolution, and size safety locks.
+>
+> 👉 **Website & Downloads:** https://nazimcanislam.github.io/byte-diet/  
+> 👉 **GitHub Repository:** https://github.com/nazimcanislam/byte-diet
+
 <div align="center">
   <img src="assets/icon.png" width="96" alt="Shrinkify icon" />
   <h1>Shrinkify</h1>

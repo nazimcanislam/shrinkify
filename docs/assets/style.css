@@ -70,6 +70,76 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+/* ARCHIVE BANNER */
+.archive-banner {
+  background: var(--badge-orange-bg);
+  color: var(--badge-orange-text);
+  border-bottom: 1px solid var(--badge-orange-border);
+  padding: 10px 16px;
+  font-size: 0.92rem;
+}
+
+.archive-banner-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 14px;
+  text-align: center;
+}
+
+.archive-lang-tr {
+  display: none;
+}
+
+html[lang="tr"] .archive-lang-en {
+  display: none;
+}
+
+html[lang="tr"] .archive-lang-tr {
+  display: flex;
+}
+
+.archive-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--badge-orange-border);
+  background: var(--card-bg);
+  color: var(--badge-orange-text);
+}
+
+.archive-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.archive-cta {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--btn-primary-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.archive-cta:hover {
+  opacity: 0.9;
+}
+
+.archive-link {
+  color: var(--badge-orange-text);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 /* NAV */
 nav {
   position: sticky;
